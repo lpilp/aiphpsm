@@ -1,0 +1,32 @@
+{
+    "name": "aiphpsm/aiphpsm",
+    "description": "PHP 国密算法实现：SM2 椭圆曲线公钥密码、SM3 哈希算法、SM4 对称加密",
+    "keywords": ["sm2", "sm3", "sm4", "国密", "gm", "cryptography", "php"],
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "aiphpsm",
+            "email": "lpilp@126.com"
+        }
+    ],
+    "require": {
+        "php": ">=7.4",
+        "ext-gmp": "*"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^9.0 || ^10.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Aiphpsm\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Aiphpsm\\Tests\\": "tests/"
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
